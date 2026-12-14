@@ -1,0 +1,22 @@
+# BLADE DANCE ARENA song pictures v1 - 2026-12-14 21:24 KST - key <tab> page <tab> cell (page 0 = covers_a.png, 1 = covers_b.png)
+grid	8	8	2048	6
+bgm_ibiza_20261208	0	0
+bgm_metaverse_20261208	0	1
+bgm_all_night_long_vocal_131	0	2
+bgm_cc_04	0	3
+bgm_chance_female_chops_133	0	4
+bgm_forever_098	0	5
+bgm_funk_05	0	6
+bgm_funk_10	0	7
+bgm_hall_of_the_metal_king_124	0	8
+bgm_happy_hour_124	0	9
+bgm_our_fantasies_100	0	10
+bgm_party_pirates_124	0	11
+bgm_tonight_124	0	12
+bgm_william_tell_metal_128	0	13
+bgm_you_and_me_124	0	14
+bgm_epicbattle_j_20261214	0	15
+bgm_flap2_20261214	0	16
+bgm_rapid5_20261214	0	17
+bgm_taishoroman_battle_20261214	0	18
+#END	19
