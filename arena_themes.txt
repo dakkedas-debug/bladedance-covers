@@ -1,0 +1,26 @@
+# BLADE DANCE ARENA arena windows v2 (c648, Codex Animated-Walls-12) - song key <TAB> theme
+# themes: 0 sakura, 1 bamboo, 2 storm, 3 caldera, 4 city, 6 skyrail, 7 lantern, 8 lagoon, 9 snowshrine, 10 cathedral, 11 digital (arena_<theme>.png here),
+#         5 orbit (home, in the world), 12 / 13 spare (arena_spare12.png / arena_spare13.png)
+# a song not listed = orbit. Keep the #END count = the number of song lines (a cut-off file is not used)
+bgm_cc_04	4
+bgm_funk_10	6
+bgm_funk_05	0
+bgm_forever_098	8
+bgm_our_fantasies_100	5
+bgm_happy_hour_124	6
+bgm_party_pirates_124	2
+bgm_you_and_me_124	0
+bgm_tonight_124	5
+bgm_hall_of_the_metal_king_124	3
+bgm_william_tell_metal_128	10
+bgm_all_night_long_vocal_131	7
+bgm_chance_female_chops_133	4
+bgm_ibiza_20261208	8
+bgm_metaverse_20261208	11
+bgm_epicbattle_j_20261214	2
+bgm_flap2_20261214	9
+bgm_rapid5_20261214	9
+bgm_taishoroman_battle_20261214	1
+bgm_omw_big_bad_20261217	3
+bgm_drama_20261217	10
+#END	21
