@@ -1,0 +1,89 @@
+BLADE DANCE (VRChat world) - the battle songs' files
+
+These .bin files are the world's battle songs, re-encoded for the world itself (its own file form, "BDS1"). Every song is shared under a
+Creative Commons licence or CC0 by its author; the credits are also shown inside the world.
+
+Changes to every song: level (constant gain), short fades at both ends, 44.1 kHz stereo, re-encoded. Tempo, pitch and arrangement are
+unchanged. The authors do not endorse this world.
+
+CC BY 3.0 = https://creativecommons.org/licenses/by/3.0/
+CC BY 4.0 = https://creativecommons.org/licenses/by/4.0/
+CC0 1.0   = https://creativecommons.org/publicdomain/zero/1.0/
+
+bgm_cc_04
+  Like Comment Subscribe Obey by Punch Deck | https://soundcloud.com/punch-deck | CC BY 3.0
+bgm_funk_05
+  Easymode by BatchBug | https://soundcloud.com/batchbug | CC BY 3.0
+bgm_funk_10
+  Funky Days by Peyruis | https://soundcloud.com/peyruis | CC BY 3.0
+  https://www.free-stock-music.com/peyruis-funky-days.html
+bgm_forever_098
+  Forever by Scandinavianz | https://soundcloud.com/scandinavianz | CC BY 3.0
+  https://www.free-stock-music.com/scandinavianz-forever.html
+bgm_our_fantasies_100
+  Our Fantasies by Oshóva | https://soundcloud.com/osh-va | CC BY 3.0
+  https://www.free-stock-music.com/oshova-our-fantasies.html
+bgm_happy_hour_124
+  Happy Hour by Peyruis | https://soundcloud.com/peyruis | CC BY 3.0
+  https://www.free-stock-music.com/peyruis-happy-hour.html
+bgm_party_pirates_124
+  Party Pirates by Alexander Nakarada | https://creatorchords.com | CC BY 4.0
+  https://creatorchords.com/music/party-pirates/
+bgm_you_and_me_124
+  You & Me by LiQWYD | https://www.liqwydmusic.com | CC BY 3.0
+  https://www.free-stock-music.com/liqwyd-you-and-me.html
+bgm_tonight_124
+  tonight by Rexlambo | https://soundcloud.com/rexlambo | CC BY 3.0
+  https://www.free-stock-music.com/rexlambo-tonight.html
+bgm_hall_of_the_metal_king_124
+  Hall of the Metal King by Alexander Nakarada | https://creatorchords.com | CC BY 4.0
+  https://creatorchords.com/music/hall-of-the-metal-king/
+bgm_william_tell_metal_128
+  William Tell Overture (metal version) by Alexander Nakarada | https://creatorchords.com | CC BY 4.0
+  https://creatorchords.com/music/william-tell-overture-metal-version/
+bgm_all_night_long_vocal_131
+  All Night Long (vocal version) by Sapajou | https://soundcloud.com/sapajoubeats | CC BY 3.0
+  https://www.free-stock-music.com/sapajou-all-night-long.html
+bgm_chance_female_chops_133
+  Chance by Alex-Productions | https://onsound.eu/ | CC BY 3.0
+  https://www.free-stock-music.com/alex-productions-motivational-vlog-music-chance.html
+bgm_ibiza_20261208
+  Ibiza by Peyruis | https://soundcloud.com/peyruis | CC BY 3.0
+  https://www.free-stock-music.com/peyruis-ibiza.html
+bgm_metaverse_20261208
+  Metaverse by Alex-Productions | https://onsound.eu/ | CC BY 3.0
+  https://www.free-stock-music.com/alex-productions-metaverse.html
+bgm_epicbattle_j_20261214
+  EpicBattle_J by PeriTune (Sei Mutsuki) | https://peritune.com | CC BY 4.0
+  https://peritune.com/blog/2021/09/16/epicbattle_j/
+bgm_flap2_20261214
+  Flap2 by PeriTune (Sei Mutsuki) | https://peritune.com | CC BY 4.0
+  https://peritune.com/blog/2019/09/11/flap2/
+bgm_rapid5_20261214
+  Rapid5 by PeriTune (Sei Mutsuki) | https://peritune.com | CC BY 4.0
+  https://peritune.com/blog/2021/03/15/rapid5/
+bgm_taishoroman_battle_20261214
+  TaishoRoman_Battle by PeriTune (Sei Mutsuki) | https://peritune.com | CC BY 4.0
+  https://peritune.com/blog/2021/04/29/taishoroman_battle/
+bgm_omw_big_bad_20261217
+  OMW to beat the big bad by Fupi | https://opengameart.org/content/omw-to-beat-the-big-bad | CC0 1.0
+bgm_drama_20261217
+  Drama by Tricks & Traps | https://opengameart.org/content/free-rhythm-game-music-pack-2 | CC0 1.0
+bgm_battle_theme_i_20261222
+  16-bit - Battle Theme I by HydroGene | https://opengameart.org/content/16-bit-battle-theme-i | CC0 1.0
+bgm_lively_tavern_20261222
+  Lively Tavern by Alexander Nakarada | https://creatorchords.com | CC BY 4.0
+  https://creatorchords.com/music/lively-tavern/
+bgm_celtic_impulse_20261223
+  Celtic Impulse by Kevin MacLeod | https://incompetech.com | CC BY 4.0
+
+"Royalty Free Music by https://www.free-stock-music.com" - the songs with a free-stock-music.com page above.
+bgm_prairie4_20261226
+  Prairie4 by PeriTune (Sei Mutsuki) | https://peritune.com | CC BY 4.0
+  https://peritune.com/blog/2019/03/01/prairie4/
+bgm_raid_folkmetal_20261226
+  Raid_FolkMetal by PeriTune (Sei Mutsuki) | https://peritune.com | CC BY 4.0
+  https://peritune.com/blog/2019/08/26/raid_folkmetal/
+bgm_fight2_20261226
+  Fight2 by PeriTune (Sei Mutsuki) | https://peritune.com | CC BY 4.0
+  https://peritune.com/blog/2015/07/19/fight2/
