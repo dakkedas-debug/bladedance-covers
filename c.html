@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>BLADE DANCE</title>
+<style>
+@font-face{font-family:Title;src:url(card/title.woff) format("woff");font-weight:700}
+*{box-sizing:border-box}
+body{margin:0;background:#0B131C;color:#E8EEF3;font:16px/1.55 system-ui,-apple-system,"Noto Sans KR","Noto Sans JP","Noto Sans SC",sans-serif}
+main{max-width:640px;margin:0 auto;padding:18px 16px 40px}
+canvas,#p{display:block;width:100%;height:auto;border-radius:12px;background:#132331}
+h1{font-size:20px;margin:20px 0 4px}
+p{margin:0;color:#A9BAC7;font-size:14px}
+.b{display:block;width:100%;border:0;border-radius:12px;padding:15px 12px;margin-top:12px;font-family:inherit;font-size:17px;font-weight:600;line-height:1.3;text-align:center;text-decoration:none;cursor:pointer;color:#E8EEF3;background:#1B3042}
+.b.main{background:#63E6B4;color:#08131A;font-size:18px;margin-top:18px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.b:focus-visible,a:focus-visible{outline:3px solid #7DB8FF;outline-offset:2px}
+.w{display:block;margin-top:26px;color:#83E8D5;text-align:center;font-size:15px}
+#h{margin-top:14px;text-align:center;word-break:keep-all;text-wrap:balance}
+#say{min-height:22px;margin-top:8px;text-align:center;color:#83E8D5}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+<canvas id="c" width="1200" height="675" role="img"></canvas>
+<img id="p" alt="" hidden>
+<h1 id="t"></h1>
+<p id="d"></p>
+<button class="b main" id="share" hidden></button>
+<div class="two">
+<button class="b" id="save"></button>
+<a class="b" id="x" target="_blank" rel="noopener"></a>
+</div>
+<p id="h"></p>
+<p id="say" role="status"></p>
+<a class="w" id="world" href="https://vrchat.com/home/world/wrld_db4bab6f-8eab-483d-94bb-c8fb88ec7457"></a>
+</main>
+<script>
+// BLADE DANCE share card. The address holds the run after the #: song . difficulty . score . combo . grade . day . percent
+// (nothing after a # is ever sent to a server; the picture is drawn on this phone). The world makes the address: MPPhotoSpot724.Run725
+(function(){
+var SONG={23:"Like Comment Subscribe Obey",35:"Easymode",40:"Funky Days",41:"Forever",42:"Our Fantasies",43:"Happy Hour",44:"Party Pirates",45:"You & Me",46:"tonight",
+47:"Hall of the Metal King",48:"William Tell Overture (metal version)",49:"All Night Long",50:"Chance",51:"Ibiza",52:"Metaverse",53:"EpicBattle_J",54:"Flap2",55:"Rapid5",
+56:"TaishoRoman_Battle",57:"OMW to beat the big bad",58:"Drama",59:"Battle Theme I",60:"Lively Tavern",61:"Celtic Impulse",62:"Prairie4",63:"Raid_FolkMetal",64:"Fight2"};
+var MODE=["NORMAL","HARD","VERY HARD"],MC=["#63E6B4","#FF7A7A","#FF6FE0"],GR=["","C","B","A","S","S+"],GC=["","#C9D4DC","#7FC8FF","#63E6B4","#FFE066","#FFD166"];
+var $=function(i){return document.getElementById(i)},v=location.hash.slice(1).split("."),int=function(s,a,b,d){var n=/^\d{1,9}$/.test(s||"")?Number(s):d;return n<a||n>b?d:n};
+var id=int(v[0],0,99,-1),mode=int(v[1],0,2,0),score=int(v[2],0,99999999,0),combo=int(v[3],0,99999,0),grade=int(v[4],0,5,0),day=int(v[5],20260101,20991231,0),pct=int(v[6],0,100,0);
+var round=int(v[7],0,999,0),rnd=id===99,song=rnd?"RANDOM":SONG[id]||"";
+var L=(navigator.language||"en").toLowerCase(),l=L.indexOf("ko")===0?0:L.indexOf("ja")===0?3:L.indexOf("zh")===0?2:1,W=function(k,e,z,j){return[k,e,z,j][l]};
+document.documentElement.lang=["ko","en","zh","ja"][l];
+var got=rnd?"ROUND "+round:grade>0?GR[grade]:pct+"%",n=function(x){return String(x).replace(/\B(?=(\d{3})+$)/g,",")};
+$("t").textContent=song?W("내 기록 카드","Your score card","你的成绩卡","スコアカード"):"BLADE DANCE";
+$("d").textContent=song?W("그림으로 저장하거나 바로 올릴 수 있어요.","Save it as a picture or share it right away.","可以保存为图片，也可以直接分享。","画像として保存したり、そのまま共有できます。"):W("월드에서 받은 QR로 열어 주세요.","Open this page with the QR from the world.","请用世界里的二维码打开此页。","ワールドのQRから開いてください。");
+$("share").textContent=W("공유하기","Share","分享","共有する");
+$("save").textContent=W("그림 저장","Save picture","保存图片","画像を保存");
+$("x").textContent=W("X에 글쓰기","Post on X","发到 X","Xに投稿");
+$("h").textContent=song?W("X에는 글과 주소만 들어가요. 그림은 저장한 다음 붙여 주세요.","X gets the text and the link. Save the picture first and attach it.","X 只会带上文字和链接，请先保存图片再添加。","Xには文章とリンクだけ入ります。画像は保存してから添付してください。"):"";
+$("world").textContent=W("VRChat에서 BLADE DANCE 열기","Open BLADE DANCE in VRChat","在 VRChat 打开 BLADE DANCE","VRChatでBLADE DANCEを開く");
+var url=$("world").href,run=song+" "+MODE[mode];
+var line=rnd?W("BLADE DANCE RANDOM "+MODE[mode]+"에서 ROUND "+round+"까지 버텼어요 ("+n(score)+"점)","Held out to round "+round+" of RANDOM "+MODE[mode]+" in BLADE DANCE ("+n(score)+")","在 BLADE DANCE 的 RANDOM "+MODE[mode]+" 坚持到第 "+round+" 回合（"+n(score)+" 分）","BLADE DANCEのRANDOM "+MODE[mode]+"でラウンド"+round+"まで到達（"+n(score)+"点）")
+ :grade>0?W("BLADE DANCE에서 "+run+"를 "+got+"로 깼어요 ("+n(score)+"점)","Cleared "+run+" with "+got+" in BLADE DANCE ("+n(score)+")","在 BLADE DANCE 以 "+got+" 通过 "+run+"（"+n(score)+" 分）","BLADE DANCEで「"+song+"」"+MODE[mode]+"を"+got+"でクリア（"+n(score)+"点）")
+ :W("BLADE DANCE에서 "+run+" "+got+"까지 갔어요 ("+n(score)+"점)","Got to "+got+" of "+run+" in BLADE DANCE ("+n(score)+")","在 BLADE DANCE 的 "+run+" 打到 "+got+"（"+n(score)+" 分）","BLADE DANCEの「"+song+"」"+MODE[mode]+"で"+got+"まで到達（"+n(score)+"点）");
+var text=line+"\n#VRChat #BLADEDANCE";
+$("x").href="https://x.com/intent/post?text="+encodeURIComponent(text)+"&url="+encodeURIComponent(url);
+var c=$("c"),g=c.getContext("2d");c.setAttribute("aria-label",song?line:"BLADE DANCE");
+function pic(src){return new Promise(function(ok){var i=new Image();i.onload=function(){ok(i)};i.onerror=function(){ok(null)};i.src=src})}
+function type(px){return"700 "+px+"px Title,system-ui,sans-serif"}
+function shade(x,y,rx,ry,a){g.save();g.translate(x,y);g.scale(rx,ry);var r=g.createRadialGradient(0,0,0,0,0,1);r.addColorStop(0,"rgba(3,8,14,"+a+")");r.addColorStop(.55,"rgba(3,8,14,"+a*.62+")");r.addColorStop(1,"rgba(3,8,14,0)");g.fillStyle=r;g.fillRect(-1,-1,2,2);g.restore()}
+function word(s,x,y,px,col,al,max){g.font=type(px);var w=g.measureText(s).width;if(max&&w>max){px*=max/w;g.font=type(px)}g.textAlign=al;g.textBaseline="alphabetic";g.shadowColor="rgba(0,0,0,.6)";g.shadowBlur=px*.16;g.shadowOffsetY=px*.03;g.fillStyle=col;g.fillText(s,x,y);g.shadowColor="transparent";return Math.min(w,max||w)}
+function draw(bg,logo){
+ g.fillStyle="#132331";g.fillRect(0,0,1200,675);
+ if(bg)g.drawImage(bg,0,0,1200,675);
+ var f=g.createLinearGradient(0,470,0,675);f.addColorStop(0,"rgba(3,8,14,0)");f.addColorStop(1,"rgba(3,8,14,.62)");g.fillStyle=f;g.fillRect(0,470,1200,205);
+ if(!song){if(logo)g.drawImage(logo,350,260,500,500*logo.height/logo.width);return}
+ shade(930,360,470,430,.60);shade(250,560,560,330,.62);shade(230,70,430,190,.40);
+ if(logo)g.drawImage(logo,52,40,372,372*logo.height/logo.width);
+ if(rnd)word(got,930,300,120,"#A8F5E9","center",470);else word(got,930,grade>0?372:330,grade>0?350:210,grade>0?GC[grade]:"#FF9A6B","center");
+ word(n(score),930,478,100,"#FFFFFF","center",470);
+ word("MAX COMBO "+n(combo),930,528,34,"#D3E0EA","center");
+ word(song,54,548,84,"#FFFFFF","left",600);
+ g.font=type(29);var w=g.measureText(MODE[mode]).width;g.fillStyle=MC[mode];g.beginPath();if(g.roundRect)g.roundRect(54,574,w+34,46,6);else g.rect(54,574,w+34,46);g.fill();
+ g.fillStyle="#0E151C";g.textAlign="left";g.fillText(MODE[mode],71,607.5);
+ var by="VRChat world  BLADE DANCE"+(day?"   "+String(day).replace(/(\d{4})(\d\d)(\d\d)/,"$1.$2.$3"):"");
+ word(by,1148,622,25,"rgba(232,238,243,.92)","right");
+}
+var file=null;
+function make(){return new Promise(function(ok){c.toBlob(function(b){ok(b)},"image/jpeg",.93)})}
+var ready=Promise.all([pic("card/"+(rnd?42:song?id:64)+".jpg"),pic("card/logo.png"),document.fonts?document.fonts.load("700 100px Title","S0").catch(function(){}):0]).then(function(r){
+ draw(r[0],r[1]);return make()}).then(function(b){
+ if(!b||!song)return;
+ var i=$("p");i.onload=function(){i.hidden=false;c.style.display="none"};i.alt=line;i.src=URL.createObjectURL(b);          // (a picture can be held down and saved everywhere)
+ file=new File([b],"BLADE_DANCE_"+song.replace(/[^A-Za-z0-9]+/g,"_")+".jpg",{type:"image/jpeg"});
+ if(navigator.canShare&&navigator.canShare({files:[file]}))$("share").hidden=false;
+});
+if(!song){$("save").parentNode.hidden=true}
+function say(s){$("say").textContent=s;clearTimeout(say.t);say.t=setTimeout(function(){$("say").textContent=""},4000)}
+$("share").onclick=function(){if(!file)return;navigator.share({files:[file],text:text+"\n"+url}).catch(function(e){if(e&&e.name!=="AbortError")say(W("공유 창을 못 열었어요. 그림 저장을 눌러 주세요.","Could not open sharing. Please use Save picture.","无法打开分享窗口，请使用保存图片。","共有画面を開けませんでした。「画像を保存」をお使いください。"))})};
+$("save").onclick=function(){if(!file)return;var a=document.createElement("a"),u=URL.createObjectURL(file);a.href=u;a.download=file.name;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u)},20000);say(W("저장했어요.","Saved.","已保存。","保存しました。"))};
+window.onhashchange=function(){location.reload()};
+window.__ready=ready;
+})();
+</script>
+</body>
+</html>
