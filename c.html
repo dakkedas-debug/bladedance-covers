@@ -74,9 +74,9 @@ function draw(bg,logo){
  g.fillStyle="#132331";g.fillRect(0,0,1200,675);
  if(bg)g.drawImage(bg,0,0,1200,675);
  var f=g.createLinearGradient(0,470,0,675);f.addColorStop(0,"rgba(3,8,14,0)");f.addColorStop(1,"rgba(3,8,14,.62)");g.fillStyle=f;g.fillRect(0,470,1200,205);
- if(!song){if(logo)g.drawImage(logo,350,260,500,500*logo.height/logo.width);return}
+ if(!song){if(logo)g.drawImage(logo,240,245,720,720*logo.height/logo.width);return}
  shade(930,360,470,430,.60);shade(250,560,560,330,.62);shade(230,70,430,190,.40);
- if(logo)g.drawImage(logo,52,40,372,372*logo.height/logo.width);
+ if(logo)g.drawImage(logo,34,20,460,460*logo.height/logo.width);
  if(rnd)word(got,930,300,120,"#A8F5E9","center",470);else word(got,930,grade>0?372:330,grade>0?350:210,grade>0?GC[grade]:"#FF9A6B","center");
  word(n(score),930,478,100,"#FFFFFF","center",470);
  word("MAX COMBO "+n(combo),930,528,34,"#D3E0EA","center");
